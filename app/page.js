@@ -110,6 +110,24 @@ export default function Home() {
         </section>
 
         <div className="sheet">
+          <section className="name-film" data-scene="pass" aria-labelledby="film-title">
+            <h2 id="film-title">
+              In Arabic, <Arabic>خالد</Arabic> means the one that lasts.
+            </h2>
+            <video
+              controls
+              playsInline
+              preload="none"
+              poster="/work/khaled-film.webp"
+              width="1280"
+              height="720"
+              aria-label="A film about Khaled’s name, 71 seconds, with music and no speech. The wind erases everything written in the sand: a note, a call, a whole day. A notebook and a bakery system rise from the sand, then a storm nearly buries his name. At dawn the name and everything he built are still standing. The sand then rises and becomes his portrait. The words on screen are in Arabic and English."
+            >
+              <source src="/work/khaled-film.mp4" type="video/mp4" />
+            </video>
+            <p>71 seconds, best with sound.</p>
+          </section>
+
           <section className="promise" data-scene="pass" aria-label="How I work">
             <p>
               {PROMISE.split(' ').map((word, i, all) => (
