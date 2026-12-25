@@ -26,5 +26,5 @@ Copy `.env.example` to `.env.local`, or set the same names at your host, then re
 
 - `data/portfolioData.js`: every fact on the page. Edit this first.
 - `components/Motion.jsx`: turns scrolling into a number (`--p`) that `app/globals.css` animates with.
-- `public/work/`: the cartoon portrait, the film about the name, the My Story screens and film, and the layers of the cake.
+- `public/work/`: the cartoon portrait, the My Story screens and film, and the layers of the cake.
 - `app/api/contact/route.js`: the contact endpoint.

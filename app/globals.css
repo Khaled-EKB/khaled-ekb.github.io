@@ -219,31 +219,6 @@ main:focus {
   background: var(--white);
 }
 
-/* The film about the name widens as it comes into view */
-.name-film {
-  --p: 0.5;
-  padding: clamp(72px, 10vw, 150px) var(--gutter) 0;
-  text-align: center;
-}
-.name-film h2 {
-  max-width: 15em;
-  margin-inline: auto;
-}
-.name-film h2 span {
-  color: var(--blue);
-}
-.name-film video {
-  width: min(100%, 1500px, 150svh);
-  margin: clamp(32px, 5vw, 72px) auto 0;
-  border-radius: clamp(14px, 2.4vw, 36px);
-  background: var(--ink);
-  transform: scale(calc(0.86 + clamp(0, var(--p) / 0.45, 1) * 0.14));
-}
-.name-film p {
-  margin-top: 20px;
-  color: var(--soft);
-}
-
 /* The promise: words fill with ink as they are read */
 .promise {
   --p: 1;
